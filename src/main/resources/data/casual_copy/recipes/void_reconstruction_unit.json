@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "LPL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "P": {
+      "item": "casual_copy:primordial_catalyst"
+    }
+  },
+  "result": {
+    "item": "casual_copy:void_reconstruction_unit"
+  }
+}

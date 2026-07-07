@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "LCL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "C": {
+      "item": "casual_copy:kaleidoscopic_catalyst"
+    }
+  },
+  "result": {
+    "item": "casual_copy:casual_synthesizer",
+    "count": 1
+  }
+}

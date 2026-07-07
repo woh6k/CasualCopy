@@ -1,0 +1,18 @@
+{
+  "type": "casual_copy:casual_synthesizing",
+  "input1": {
+    "item": "minecraft:dragon_egg"
+  },
+  "input2": {
+    "item": "minecraft:chorus_fruit"
+  },
+  "consumable": {
+    "item": "casual_copy:primordial_catalyst"
+  },
+  "consumable_count": 1,
+  "time": 1200,
+  "result": {
+    "item": "casual_copy:advanced_copy_component",
+    "count": 1
+  }
+}

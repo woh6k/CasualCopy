@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "casual_copy:block/casual_synthesizer_side",
+    "top": "casual_copy:block/casual_synthesizer_top",
+    "bottom": "casual_copy:block/casual_synthesizer_bottom"
+  }
+}
